@@ -59,5 +59,12 @@ const usersObject = [
 Compare and contrast these two options. Which would _you_ choose and why? What are the tradeoffs of each container? Consider how the container you choose makes it easy / difficult to find a user, to iterate through the users, etc...
 
 ### Response
+I would personally choose the **object of objects** because it seems a lot more earier to find a specific person. For example, if I specifically want to look for `SpongeBob`, I can just use the simple code `userObject. SpongeBob`. Instead of iterating through **array of objects**. You would have to use a `forEach` method to loop through the usernames to find the value SpongeBob.
 
-Add your response here...
+```js
+
+usersObject.forEach(findUser => userObject.username === 'Spongebob')
+
+```
+
+The **object of objects** could provide more simplicity, but I personally see it more viable than the **array of objects**. The array of objects seems a lot more strict because you have to check if the String 'SpongeBob' is true; if not, keep checking for it. It can lead to more spelling errors because you have to strictly look for the exact string. 
